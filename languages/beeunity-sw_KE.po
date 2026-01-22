@@ -1,0 +1,149 @@
+# Kiswahili Translation for BeeUnity
+# Copyright (C) 2026 Matthew B
+# This file is distributed under the GPL v2 or later.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: BeeUnity 1.0.0\n"
+"Language: sw_KE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "BeeUnity"
+msgstr "BeeUnity"
+
+msgid "Dashboard"
+msgstr "Dashibodi"
+
+msgid "Hives"
+msgstr "Mzinga"
+
+msgid "Predictions"
+msgstr "Utabiri"
+
+msgid "Disease & Pests"
+msgstr "Magonjwa na Wadudu"
+
+msgid "Yield Optimizer"
+msgstr "Kuboresha Mavuno"
+
+msgid "Marketplace"
+msgstr "Soko"
+
+msgid "Settings"
+msgstr "Mipangilio"
+
+msgid "Loading..."
+msgstr "Inapakia..."
+
+msgid "An error occurred"
+msgstr "Kosa limetokea"
+
+msgid "Success!"
+msgstr "Mafanikio!"
+
+msgid "Total Hives"
+msgstr "Jumla ya Mizinga"
+
+msgid "Last Data Sync"
+msgstr "Usawazishaji wa Mwisho"
+
+msgid "Active Alerts"
+msgstr "Tahadhari Zinazofanya Kazi"
+
+msgid "Hive Locations - Makueni County"
+msgstr "Maeneo ya Mizinga - Kaunti ya Makueni"
+
+msgid "Recent Predictions"
+msgstr "Utabiri wa Hivi Karibuni"
+
+msgid "Quick Actions"
+msgstr "Vitendo vya Haraka"
+
+msgid "Sync Data Now"
+msgstr "Sawazisha Data Sasa"
+
+msgid "Train ML Models"
+msgstr "Fundisha Mifano ya ML"
+
+msgid "View Predictions"
+msgstr "Angalia Utabiri"
+
+msgid "Alerts & Notifications"
+msgstr "Tahadhari na Arifa"
+
+msgid "No active alerts"
+msgstr "Hakuna tahadhari zinazofanya kazi"
+
+msgid "Current Weather - Makueni"
+msgstr "Hali ya Hewa Sasa - Makueni"
+
+msgid "Loading weather..."
+msgstr "Inapakia hali ya hewa..."
+
+msgid "Temperature:"
+msgstr "Joto:"
+
+msgid "Humidity:"
+msgstr "Unyevu:"
+
+msgid "Wind Speed:"
+msgstr "Kasi ya Upepo:"
+
+msgid "Precipitation:"
+msgstr "Mvua:"
+
+msgid "Excellent conditions for colonization"
+msgstr "Hali nzuri sana kwa ukoloni"
+
+msgid "Good conditions for colonization"
+msgstr "Hali nzuri kwa ukoloni"
+
+msgid "Moderate conditions - monitor closely"
+msgstr "Hali ya wastani - fuatilia kwa karibu"
+
+msgid "Poor conditions - wait for better weather"
+msgstr "Hali mbaya - subiri hali ya hewa nzuri"
+
+msgid "Honey Marketplace"
+msgstr "Soko la Asali"
+
+msgid "All Products"
+msgstr "Bidhaa Zote"
+
+msgid "Honey"
+msgstr "Asali"
+
+msgid "Beeswax"
+msgstr "Nta"
+
+msgid "Propolis"
+msgstr "Propolis"
+
+msgid "Create Listing"
+msgstr "Unda Tangazo"
+
+msgid "Loading listings..."
+msgstr "Inapakia matangazo..."
+
+msgid "No listings available"
+msgstr "Hakuna matangazo"
+
+msgid "Seller:"
+msgstr "Muuzaji:"
+
+msgid "Contact Seller"
+msgstr "Wasiliana na Muuzaji"
+
+msgid "Invalid hive ID"
+msgstr "Kitambulisho cha mzinga si sahihi"
+
+msgid "Location:"
+msgstr "Mahali:"
+
+msgid "Loading status..."
+msgstr "Inapakia hali..."
+
+msgid "Weather Information"
+msgstr "Taarifa za Hali ya Hewa"

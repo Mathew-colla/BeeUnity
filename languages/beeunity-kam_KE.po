@@ -1,0 +1,98 @@
+# Kamba Translation for BeeUnity
+# Copyright (C) 2026 Matthew B
+# This file is distributed under the GPL v2 or later.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: BeeUnity 1.0.0\n"
+"Language: kam_KE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "BeeUnity"
+msgstr "BeeUnity"
+
+msgid "Dashboard"
+msgstr "Kibao kya Kukwata"
+
+msgid "Hives"
+msgstr "Nzuki"
+
+msgid "Predictions"
+msgstr "Itatamyo"
+
+msgid "Disease & Pests"
+msgstr "Malwae na Tunya"
+
+msgid "Yield Optimizer"
+msgstr "Uteithyo wa Mavuno"
+
+msgid "Marketplace"
+msgstr "Ndika"
+
+msgid "Settings"
+msgstr "Mipangilio"
+
+msgid "Loading..."
+msgstr "Yikunika..."
+
+msgid "An error occurred"
+msgstr "Ikosa niikilwe"
+
+msgid "Success!"
+msgstr "Nduumo!"
+
+msgid "Total Hives"
+msgstr "Nzuki syonthe"
+
+msgid "Last Data Sync"
+msgstr "Usavazya wa Data wa Muvilu"
+
+msgid "Active Alerts"
+msgstr "Ilaini sya Uumiani"
+
+msgid "Hive Locations - Makueni County"
+msgstr "Andu ma Nzuki - Kaunti ya Makueni"
+
+msgid "Recent Predictions"
+msgstr "Itatamyo sya Thina"
+
+msgid "Quick Actions"
+msgstr "Mithembo ya Miuvithu"
+
+msgid "Sync Data Now"
+msgstr "Savazya Data Nthini"
+
+msgid "Train ML Models"
+msgstr "Ethia Mifano ya ML"
+
+msgid "View Predictions"
+msgstr "Ona Itatamyo"
+
+msgid "Honey Marketplace"
+msgstr "Ndika wa Uki"
+
+msgid "All Products"
+msgstr "Indo Syonthe"
+
+msgid "Honey"
+msgstr "Uki"
+
+msgid "Beeswax"
+msgstr "Muta"
+
+msgid "Create Listing"
+msgstr "Ika Utangazo"
+
+msgid "Seller:"
+msgstr "Muusi:"
+
+msgid "Contact Seller"
+msgstr "Tamya Muusi"
+
+msgid "Location:"
+msgstr "Wendi:"
+
+msgid "Weather Information"
+msgstr "Matanwa ma Inya"

@@ -1,0 +1,127 @@
+/* BeeUnity Public Styles */
+
+.beeunity-hive-status {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+.beeunity-hive-status h3 {
+    color: #2271b1;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2271b1;
+    padding-bottom: 10px;
+}
+
+.hive-location {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.beeunity-predictions {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+.beeunity-weather {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+.beeunity-marketplace {
+    padding: 20px 0;
+}
+
+.marketplace-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.marketplace-filters select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.listing-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.listing-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.listing-card h3 {
+    margin: 0 0 15px 0;
+    color: #2271b1;
+    text-transform: capitalize;
+}
+
+.listing-card .quantity {
+    font-size: 16px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.listing-card .price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4caf50;
+    margin: 10px 0;
+}
+
+.listing-card .farmer {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+.listing-card .button {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: #2271b1;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.listing-card .button:hover {
+    background: #135e96;
+}
+
+@media (max-width: 768px) {
+    .listings-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .marketplace-filters {
+        flex-direction: column;
+    }
+}

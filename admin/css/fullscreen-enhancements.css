@@ -1,0 +1,376 @@
+/**
+ * Full Screen Dashboard Enhancements
+ * Modern, Creative, and Innovative Design Elements
+ */
+
+/* ===== SMOOTH SCROLLING & PERFORMANCE ===== */
+* {
+    scroll-behavior: smooth;
+}
+
+body.fullscreen-active {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* ===== GLASSMORPHISM EFFECTS ===== */
+.stat-card,
+.beeunity-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* ===== GRADIENT ACCENTS ===== */
+.fullscreen-header {
+    position: relative;
+    overflow: hidden;
+}
+
+.fullscreen-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    animation: rotate 30s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ===== INTERACTIVE HOVER STATES ===== */
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(34,113,177,0.05) 0%, rgba(16,185,129,0.05) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 16px;
+    pointer-events: none;
+}
+
+.stat-card:hover::before {
+    opacity: 1;
+}
+
+/* ===== MODERN SCROLL INDICATOR ===== */
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2271b1, #10B981, #F59E0B);
+    z-index: 10001;
+    transition: width 0.1s ease;
+}
+
+/* ===== ENHANCED SHADOWS WITH DEPTH ===== */
+.beeunity-card {
+    box-shadow: 
+        0 1px 3px rgba(0,0,0,0.06),
+        0 4px 12px rgba(0,0,0,0.08),
+        0 8px 24px rgba(0,0,0,0.06);
+}
+
+.beeunity-card:hover {
+    box-shadow: 
+        0 4px 12px rgba(0,0,0,0.08),
+        0 8px 24px rgba(0,0,0,0.1),
+        0 16px 48px rgba(0,0,0,0.08);
+}
+
+/* ===== PULSE ANIMATIONS FOR LIVE DATA ===== */
+.sync-status .pulse {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #10B981;
+    border-radius: 50%;
+    margin-right: 8px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.5;
+        transform: scale(1.2);
+    }
+}
+
+/* ===== MODERN DATA VISUALIZATION ===== */
+.metric-gauge {
+    position: relative;
+    padding: 20px 0;
+}
+
+.gauge-needle {
+    transform-origin: 100px 100px;
+    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===== GRADIENT TEXT EFFECTS ===== */
+.dashboard-title {
+    background: linear-gradient(135deg, #ffffff 0%, rgba(255,255,255,0.9) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== MICRO-INTERACTIONS ===== */
+.quick-actions .button {
+    position: relative;
+    overflow: hidden;
+}
+
+.quick-actions .button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.quick-actions .button:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* ===== SKELETON LOADING ===== */
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* ===== ENHANCED TYPOGRAPHY WITH READABILITY ===== */
+p, li, span, div {
+    line-height: 1.7;
+    letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+}
+
+/* ===== MODERN FOCUS STATES ===== */
+*:focus-visible {
+    outline: 3px solid rgba(34,113,177,0.5);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+button:focus-visible {
+    box-shadow: 0 0 0 4px rgba(34,113,177,0.2);
+}
+
+/* ===== GRID ENHANCEMENTS ===== */
+.beeunity-content {
+    display: grid;
+    grid-auto-rows: min-content;
+    align-items: start;
+}
+
+/* ===== STICKY SIDEBAR ===== */
+.content-right {
+    position: sticky;
+    top: 120px;
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(34,113,177,0.3) transparent;
+}
+
+.content-right::-webkit-scrollbar {
+    width: 6px;
+}
+
+.content-right::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.content-right::-webkit-scrollbar-thumb {
+    background: rgba(34,113,177,0.3);
+    border-radius: 3px;
+}
+
+.content-right::-webkit-scrollbar-thumb:hover {
+    background: rgba(34,113,177,0.5);
+}
+
+/* ===== ENHANCED MAP CONTAINER ===== */
+#beeunity-map {
+    position: relative;
+    overflow: hidden;
+    border: 2px solid rgba(34,113,177,0.1);
+}
+
+#beeunity-map::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 12px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+    pointer-events: none;
+}
+
+/* ===== WEATHER WIDGET ENHANCEMENTS ===== */
+.weather-info p {
+    transition: background 0.2s ease;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 8px 0;
+}
+
+.weather-info p:hover {
+    background: rgba(34,113,177,0.05);
+}
+
+/* ===== STATUS BADGES WITH ICONS ===== */
+.status-badge {
+    position: relative;
+    padding-left: 24px;
+}
+
+.status-badge.good::before {
+    content: '✓';
+    position: absolute;
+    left: 8px;
+    font-weight: bold;
+}
+
+.status-badge.warning::before {
+    content: '⚠';
+    position: absolute;
+    left: 8px;
+}
+
+.status-badge.danger::before {
+    content: '✕';
+    position: absolute;
+    left: 8px;
+    font-weight: bold;
+}
+
+/* ===== PREDICTION CARDS WITH GLOW ===== */
+.prediction-card {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.prediction-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(135deg, rgba(34,113,177,0.2), rgba(16,185,129,0.2));
+    border-radius: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+}
+
+.prediction-card:hover::before {
+    opacity: 1;
+}
+
+/* ===== BUTTON RIPPLE EFFECT ===== */
+.button, .button-primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.button::after, .button-primary::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.4s, height 0.4s;
+}
+
+.button:active::after, .button-primary:active::after {
+    width: 200px;
+    height: 200px;
+}
+
+/* ===== RESPONSIVE ENHANCEMENTS ===== */
+@media (max-width: 1200px) {
+    .content-right {
+        position: relative;
+        top: 0;
+        max-height: none;
+    }
+}
+
+/* ===== DARK MODE SUPPORT (FUTURE) ===== */
+@media (prefers-color-scheme: dark) {
+    /* Dark mode styles can be added here for future enhancement */
+}
+
+/* ===== PRINT OPTIMIZATION ===== */
+@media print {
+    .fullscreen-header::before,
+    .stat-card::before,
+    .skeleton,
+    .pulse {
+        display: none !important;
+    }
+    
+    * {
+        color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+/* ===== HIGH CONTRAST MODE ===== */
+@media (prefers-contrast: high) {
+    .stat-card,
+    .beeunity-card {
+        border: 2px solid currentColor;
+    }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,164 @@
+# BeeUnity Plugin Translation Template
+# Copyright (C) 2026 Matthew B
+# This file is distributed under the GPL v2 or later.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: BeeUnity 1.0.0\n"
+"Report-Msgid-Bugs-To: support@beeunity.makueni.org\n"
+"POT-Creation-Date: 2026-01-12 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: beeunity.php
+msgid "BeeUnity"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Hives"
+msgstr ""
+
+msgid "Predictions"
+msgstr ""
+
+msgid "Disease & Pests"
+msgstr ""
+
+msgid "Yield Optimizer"
+msgstr ""
+
+msgid "Marketplace"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "An error occurred"
+msgstr ""
+
+msgid "Success!"
+msgstr ""
+
+msgid "Total Hives"
+msgstr ""
+
+msgid "Last Data Sync"
+msgstr ""
+
+msgid "Active Alerts"
+msgstr ""
+
+msgid "Hive Locations - Makueni County"
+msgstr ""
+
+msgid "Recent Predictions"
+msgstr ""
+
+msgid "Quick Actions"
+msgstr ""
+
+msgid "Sync Data Now"
+msgstr ""
+
+msgid "Train ML Models"
+msgstr ""
+
+msgid "View Predictions"
+msgstr ""
+
+msgid "Alerts & Notifications"
+msgstr ""
+
+msgid "No active alerts"
+msgstr ""
+
+msgid "Current Weather - Makueni"
+msgstr ""
+
+msgid "Loading weather..."
+msgstr ""
+
+msgid "Temperature:"
+msgstr ""
+
+msgid "Humidity:"
+msgstr ""
+
+msgid "Wind Speed:"
+msgstr ""
+
+msgid "Precipitation:"
+msgstr ""
+
+msgid "Excellent conditions for colonization"
+msgstr ""
+
+msgid "Good conditions for colonization"
+msgstr ""
+
+msgid "Moderate conditions - monitor closely"
+msgstr ""
+
+msgid "Poor conditions - wait for better weather"
+msgstr ""
+
+msgid "Immediate inspection required"
+msgstr ""
+
+msgid "Consider treatment with approved miticides"
+msgstr ""
+
+msgid "Monitor mite levels regularly"
+msgstr ""
+
+msgid "Honey Marketplace"
+msgstr ""
+
+msgid "All Products"
+msgstr ""
+
+msgid "Honey"
+msgstr ""
+
+msgid "Beeswax"
+msgstr ""
+
+msgid "Propolis"
+msgstr ""
+
+msgid "Create Listing"
+msgstr ""
+
+msgid "Loading listings..."
+msgstr ""
+
+msgid "No listings available"
+msgstr ""
+
+msgid "Seller:"
+msgstr ""
+
+msgid "Contact Seller"
+msgstr ""
+
+msgid "Invalid hive ID"
+msgstr ""
+
+msgid "Location:"
+msgstr ""
+
+msgid "Loading status..."
+msgstr ""
+
+msgid "Weather Information"
+msgstr ""
