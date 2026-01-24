@@ -514,7 +514,7 @@ The **BeeUnity Premier Dashboard** is a comprehensive, professional, innovative,
 
 ---
 
-**Designed with ❤️ for Makueni County Beekeepers**
+**Designed with ❤️ for Makueni County Beekeepers by The Open University Of Kenya,Data Science (Cohort2) Group 2**
 
 *Transform Your Apiary. Maximize Your Harvest. 🐝🍯*
 
