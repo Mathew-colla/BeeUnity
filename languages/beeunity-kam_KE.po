@@ -23,58 +23,58 @@ msgid "Predictions"
 msgstr "Itatamyo"
 
 msgid "Disease & Pests"
-msgstr "Malwae na Tunya"
+msgstr "Mauwau na Mitutu"
 
 msgid "Yield Optimizer"
-msgstr "Uteithyo wa Mavuno"
+msgstr "Kwongela Usyao"
 
 msgid "Marketplace"
-msgstr "Ndika"
+msgstr "Ndukani"
 
 msgid "Settings"
-msgstr "Mipangilio"
+msgstr "Mivangilio"
 
 msgid "Loading..."
-msgstr "Yikunika..."
+msgstr "kwosea..."
 
 msgid "An error occurred"
-msgstr "Ikosa niikilwe"
+msgstr "Ikosa niyalika"
 
 msgid "Success!"
-msgstr "Nduumo!"
+msgstr "Kwika Nesa!"
 
 msgid "Total Hives"
-msgstr "Nzuki syonthe"
+msgstr "Miatu syonthe"
 
 msgid "Last Data Sync"
-msgstr "Usavazya wa Data wa Muvilu"
+msgstr "Maumanyithia Kwonekana ma mwisyo"
 
 msgid "Active Alerts"
-msgstr "Ilaini sya Uumiani"
+msgstr "Umanyithia Wa Vata"
 
 msgid "Hive Locations - Makueni County"
-msgstr "Andu ma Nzuki - Kaunti ya Makueni"
+msgstr "lokesheni ya Miatu - Kaunti ya Makueni"
 
 msgid "Recent Predictions"
-msgstr "Itatamyo sya Thina"
+msgstr "Kimanithia Kya Mituki"
 
 msgid "Quick Actions"
-msgstr "Mithembo ya Miuvithu"
+msgstr "Atua ya Mituki"
 
 msgid "Sync Data Now"
-msgstr "Savazya Data Nthini"
+msgstr "Vunganisya Mauvoo Ooyu"
 
 msgid "Train ML Models"
-msgstr "Ethia Mifano ya ML"
+msgstr "Somethia ML Modeli  Ooyu"
 
 msgid "View Predictions"
-msgstr "Ona Itatamyo"
+msgstr "Ona Mauvoo meu"
 
 msgid "Honey Marketplace"
-msgstr "Ndika wa Uki"
+msgstr "Nduka Ya  Uki"
 
 msgid "All Products"
-msgstr "Indo Syonthe"
+msgstr "Orotha  Syonthe"
 
 msgid "Honey"
 msgstr "Uki"
@@ -83,16 +83,16 @@ msgid "Beeswax"
 msgstr "Muta"
 
 msgid "Create Listing"
-msgstr "Ika Utangazo"
+msgstr "Seuvya Listi"
 
 msgid "Seller:"
-msgstr "Muusi:"
+msgstr "Muthoosya:"
 
 msgid "Contact Seller"
-msgstr "Tamya Muusi"
+msgstr "Kwatana na Muthoosya"
 
 msgid "Location:"
-msgstr "Wendi:"
+msgstr "Lokesheni:"
 
 msgid "Weather Information"
-msgstr "Matanwa ma Inya"
+msgstr "Maundu Ma Nzeve"
