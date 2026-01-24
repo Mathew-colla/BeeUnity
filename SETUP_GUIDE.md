@@ -415,6 +415,6 @@ Track these KPIs:
 
 ---
 
-**Congratulations!** Your BeeUnity plugin is now fully configured and ready to support community beekeeping in Makueni County. 🐝
+**Developed by The Open University Of Kenya,Data Science (Cohort2) - Group 2 to support community beekeeping in Makueni County** 🐝
 
 For questions or support, contact: support@beeunity.makueni.org
