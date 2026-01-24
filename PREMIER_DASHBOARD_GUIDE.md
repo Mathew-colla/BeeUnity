@@ -443,6 +443,7 @@ Each recommendation includes:
 ---
 
 **Status:** ✅ BeeUnity Premier Dashboard Ready for Production
+**Developed by: The Open University Of Kenya,Data Science (Cohort2) - Group 2**
 
 **Version:** 3.2.1  
 **AI Models:** 4 Deep Learning Systems  
