@@ -152,9 +152,9 @@ Welcome to **BeeUnity Premier Dashboard** - a world-class, professional, innovat
 - **Market Demand** - Current market conditions
 
 #### Price Categories (KES):
-- **Raw Honey:** KES 4,500/kg (±5% variation)
-- **Processed Honey:** KES 6,200/kg
-- **Premium Grade:** KES 8,500/kg
+- **Raw Honey:** KES 800/kg (±5% variation)
+- **Processed Honey:** KES 1,000/kg
+- **Premium Grade:** KES 1,200/kg
 
 #### Benefits:
 - Optimize selling timing
