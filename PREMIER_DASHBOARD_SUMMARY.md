@@ -237,9 +237,9 @@
 - Suitable Seasons: Nov-Feb, Mar-May
 
 ### Pricing:
-- Raw Honey: KES 4,500/kg
-- Processed: KES 6,200/kg
-- Premium: KES 8,500/kg
+- Raw Honey: KES 800/kg
+- Processed: KES 1,000/kg
+- Premium: KES 1,200/kg
 
 ### Local Features:
 - 9 hives configured
