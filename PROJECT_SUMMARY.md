@@ -340,7 +340,7 @@ GPL v2 or later - Free and open source
 
 ## 📞 Contact & Support
 
-- **Developer**: Matthew B
+- **Developer**: The Open University Of Kenya,Data Science (Cohort2) Group 2.
 - **Location**: Makueni County, Kenya
 - **Email**: support@beeunity.makueni.org
 - **Documentation**: See README.md and SETUP_GUIDE.md
