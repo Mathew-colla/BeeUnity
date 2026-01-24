@@ -354,7 +354,7 @@ wp-content/debug.log
 ## 📞 Support & Documentation
 
 ### Documentation Files:
-
+** Developed by The Open University Of Kenya,Data Science (Cohort2)- Group 2 **
 1. **PREMIER_DASHBOARD_GUIDE.md** - User guide for farmers
 2. **This file** - Implementation guide
 3. **API Documentation** - REST API reference
