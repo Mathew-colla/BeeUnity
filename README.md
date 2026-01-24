@@ -285,7 +285,7 @@ GPL v2 or later
 
 ## Credits
 
-- **Developer**: Matthew B
+- **Developer**: The Open University Of Kenya,Data Science (Cohort2)- Group 2.
 - **Data Sources**: Open-Meteo, Google Earth Engine
 - **Location**: Makueni County, Kenya
 
